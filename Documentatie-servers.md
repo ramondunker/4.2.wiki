@@ -2038,6 +2038,37 @@ mssql.secure_connection=Off
 
 Snort
 
+C:\Snort\rules\local.rules
+
+```
+# Copyright 2001-2021 Sourcefire, Inc. All Rights Reserved.
+#
+# This file contains (i) proprietary rules that were created, tested and certified by
+# Sourcefire, Inc. (the "VRT Certified Rules") that are distributed under the VRT
+# Certified Rules License Agreement (v 2.0), and (ii) rules that were created by
+# Sourcefire and other third parties (the "GPL Rules") that are distributed under the
+# GNU General Public License (GPL), v2.
+# 
+# The VRT Certified Rules are owned by Sourcefire, Inc. The GPL Rules were created
+# by Sourcefire and other third parties. The GPL Rules created by Sourcefire are
+# owned by Sourcefire, Inc., and the GPL Rules not created by Sourcefire are owned by
+# their respective creators. Please see http://www.snort.org/snort/snort-team/ for a
+# list of third party owners and their respective copyrights.
+# 
+# In order to determine what rules are VRT Certified Rules or GPL Rules, please refer
+# to the VRT Certified Rules License Agreement (v2.0).
+#
+#-------------
+# LOCAL RULES
+#-------------
+
+alert ip any any -> any any (msg: "ICMP packet detected!"; sid: 1; rev:1;)
+alert tcp any any -> any 80 (msg:"TCP Testing Rule"; sid:1000002; rev:1;)
+alert udp any any -> any 53 (msg:"DNS Request Detected";sid:9000000;)
+alert udp any 53 -> any any (msg:"DNS Reply Detected";sid:9000001;)
+
+```
+
 C:\Snort\etc\snort.conf
 
 ```
