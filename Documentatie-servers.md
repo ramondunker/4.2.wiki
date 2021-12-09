@@ -2714,3 +2714,87 @@ include $RULE_PATH/x11.rules
 include threshold.conf
 
 ```
+## DHCP
+```
+Add-DhcpServerv4Scope
+-Computername "HW-DHCP.Harderwijk.uni" ` 
+-Name "1321-Docenten-PUT" `
+-Description "Docenten Putten VLAN 1321" `
+-StartRange 10.13.21.1 `
+-EndRange 10.13.21.254 ` 
+-SubnetMask 255.255.255.0 `
+-LeaseDuration 2.00:00:00 `
+-State Active `
+
+Add-Dhcpserverv4ExclusionRange
+-ScopeId 10.13.21.0 `
+-StartRange 10.13.21.1 ` 
+-EndRange 10.13.21.10 `
+
+Set-DhcpServerv4OptionValue 
+-ComputerName "HW-DHCP.Harderwijk.uni" ` 
+-Router "10.13.21.1" ` 
+-DnsServer "10.13.2.11" ` 
+-DnsDomain "Harderwijk.uni" `
+-ScopeId 10.13.21.0 `
+
+Add-DhcpServerv4Scope -Computername "HW-DHCP.Harderwijk.uni" -Name "1321-Docenten-PUT" -Description "Docenten Putten VLAN 1321" -StartRange 10.13.21.1 -EndRange 10.13.21.254 -SubnetMask 255.255.255.0 -LeaseDuration 2.00:00:00 -State Active 
+Add-Dhcpserverv4ExclusionRange -ScopeId 10.13.21.0 -StartRange 10.13.21.1 -EndRange 10.13.21.10
+Set-DhcpServerv4OptionValue -ComputerName "HW-DHCP.Harderwijk.uni" -Router "10.13.21.1" -DnsServer "10.13.2.11" -DnsDomain "Harderwijk.uni" -ScopeId 10.13.21.0
+*******************************************************************
+
+Add-DhcpServerv4Scope
+-Computername "HW-DHCP.Harderwijk.uni" ` 
+-Name "1329-Management-PUT" `
+-Description "Management Putten VLAN 1329" `
+-StartRange 10.13.29.1 `
+-EndRange 10.13.29.254 ` 
+-SubnetMask 255.255.255.0 `
+-LeaseDuration 2.00:00:00 `
+-State Active `
+
+Add-Dhcpserverv4ExclusionRange
+-ScopeId 10.13.29.0 `
+-StartRange 10.13.29.1 ` 
+-EndRange 10.13.29.10 `
+
+Set-DhcpServerv4OptionValue 
+-ComputerName "HW-DHCP.Harderwijk.uni" ` 
+-Router "10.13.29.1" ` 
+-DnsServer "10.13.2.11" ` 
+-DnsDomain "Harderwijk.uni" `
+-ScopeId 10.13.29.0 `
+
+Add-DhcpServerv4Scope -Computername "HW-DHCP.Harderwijk.uni" -Name "1329-Management-PUT" -Description "Management Putten VLAN 1329" -StartRange 10.13.29.1 -EndRange 10.13.29.254 -SubnetMask 255.255.255.0 -LeaseDuration 2.00:00:00 -State Active
+Add-Dhcpserverv4ExclusionRange -ScopeId 10.13.29.0 -StartRange 10.13.29.1 -EndRange 10.13.29.10
+Set-DhcpServerv4OptionValue -ComputerName "HW-DHCP.Harderwijk.uni" -Router "10.13.29.1" -DnsServer "10.13.2.11" -DnsDomain "Harderwijk.uni" -ScopeId 10.13.29.0
+********************************************************************
+Add-DhcpServerv4Scope -Computername "HW-DHCP.Harderwijk.uni" -Name "1331-Docenten-NUN" -Description "Docenten Nunspeet VLAN 1331" -StartRange 10.13.31.1 -EndRange 10.13.31.254 -SubnetMask 255.255.255.0 -LeaseDuration 2.00:00:00 -State Active
+Add-Dhcpserverv4ExclusionRange -ScopeId 10.13.31.0 -StartRange 10.13.31.1 -EndRange 10.13.31.10
+Set-DhcpServerv4OptionValue -ComputerName "HW-DHCP.Harderwijk.uni" -Router "10.13.31.1" -DnsServer "10.13.2.11" -DnsDomain "Harderwijk.uni" -ScopeId 10.13.31.0
+********************************************************************
+Add-DhcpServerv4Scope -Computername "HW-DHCP.Harderwijk.uni" -Name "1339-Management-NUN" -Description "Management Nunspeet VLAN 1339" -StartRange 10.13.39.1 -EndRange 10.13.39.254 -SubnetMask 255.255.255.0 -LeaseDuration 2.00:00:00 -State Active
+Add-Dhcpserverv4ExclusionRange -ScopeId 10.13.39.0 -StartRange 10.13.39.1 -EndRange 10.13.39.10
+Set-DhcpServerv4OptionValue -ComputerName "HW-DHCP.Harderwijk.uni" -Router "10.13.39.1" -DnsServer "10.13.2.11" -DnsDomain "Harderwijk.uni" -ScopeId 10.13.39.0
+********************************************************************
+Add-DhcpServerv4Scope -Computername "HW-DHCP.Harderwijk.uni" -Name "1312-Studenten-HW" -Description "Studenten Harderwijk VLAN 1312" -StartRange 10.13.12.1 -EndRange 10.13.15.254 -SubnetMask 255.255.252.0 -LeaseDuration 2.00:00:00 -State Active
+Add-Dhcpserverv4ExclusionRange -ScopeId 10.13.12.0 -StartRange 10.13.12.1 -EndRange 10.13.12.10
+Set-DhcpServerv4OptionValue -ComputerName "HW-DHCP.Harderwijk.uni" -Router "10.13.12.1" -DnsServer "10.13.2.11" -DnsDomain "Harderwijk.uni" -ScopeId 10.13.12.0
+********************************************************************
+Add-DhcpServerv4Scope -Computername "HW-DHCP.Harderwijk.uni" -Name "1324-Studenten-PUT" -Description "Studenten Putten VLAN 1324" -StartRange 10.13.24.1 -EndRange 10.13.27.254 -SubnetMask 255.255.252.0 -LeaseDuration 2.00:00:00 -State Active
+Add-Dhcpserverv4ExclusionRange -ScopeId 10.13.24.0 -StartRange 10.13.24.1 -EndRange 10.13.24.10
+Set-DhcpServerv4OptionValue -ComputerName "HW-DHCP.Harderwijk.uni" -Router "10.13.24.1" -DnsServer "10.13.2.11" -DnsDomain "Harderwijk.uni" -ScopeId 10.13.24.0
+********************************************************************
+Add-DhcpServerv4Scope -Computername "HW-DHCP.Harderwijk.uni" -Name "1332-Studenten-NUN" -Description "Studenten Nunspeet VLAN 1332" -StartRange 10.13.32.1 -EndRange 10.13.35.254 -SubnetMask 255.255.252.0 -LeaseDuration 2.00:00:00 -State Active
+Add-Dhcpserverv4ExclusionRange -ScopeId 10.13.32.0 -StartRange 10.13.32.1 -EndRange 10.13.32.10
+Set-DhcpServerv4OptionValue -ComputerName "HW-DHCP.Harderwijk.uni" -Router "10.13.32.1" -DnsServer "10.13.2.11" -DnsDomain "Harderwijk.uni" -ScopeId 10.13.32.0
+********************************************************************
+Add-DhcpServerv4Scope -Computername "HW-DHCP.Harderwijk.uni" -Name "1319-Management-PUT" -Description "Management Harderwijk VLAN 1319" -StartRange 10.13.19.1 -EndRange 10.13.19.254 -SubnetMask 255.255.255.0 -LeaseDuration 2.00:00:00 -State Active
+Add-Dhcpserverv4ExclusionRange -ScopeId 10.13.19.0 -StartRange 10.13.19.1 -EndRange 10.13.19.10
+Set-DhcpServerv4OptionValue -ComputerName "HW-DHCP.Harderwijk.uni" -Router "10.13.19.1" -DnsServer "10.13.2.11" -DnsDomain "Harderwijk.uni" -ScopeId 10.13.19.0
+********************************************************************
+Add-DhcpServerv4Scope -Computername "HW-DHCP.Harderwijk.uni" -Name "1311-Docenten-HW" -Description "Docenten Harderwijk VLAN 1311" -StartRange 10.13.11.1 -EndRange 10.13.11.254 -SubnetMask 255.255.255.0 -LeaseDuration 2.00:00:00 -State Active
+Add-Dhcpserverv4ExclusionRange -ScopeId 10.13.11.0 -StartRange 10.13.11.1 -EndRange 10.13.11.10
+Set-DhcpServerv4OptionValue -ComputerName "HW-DHCP.Harderwijk.uni" -Router "10.13.11.1" -DnsServer "10.13.2.11" -DnsDomain "Harderwijk.uni" -ScopeId 10.13.11.0
+********************************************************************
+```
