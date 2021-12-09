@@ -2033,3 +2033,5 @@ mssql.secure_connection=Off
 ;max_input_vars = 5000
 
 ```
+
+## Log server
