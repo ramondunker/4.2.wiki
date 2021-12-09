@@ -6,10 +6,15 @@ Wekelijks vinden er stand-ups plaats waarbij voortgang bijgehouden wordt.
 Todo lijst voor elke fase.
 
 ## Fase 1:
-* OSPF priorities
-* Spanning-Tree priorities
 * Powershell automation scripts
-* Switch 3 ssh wachtwoord veranderen
+
+## Fase 2:
+
+
+## Fase 3:
+* Redundancy netwerk niveau
+
+
 
 
 
