@@ -4,3 +4,5 @@ In de eerste week hebben wij het netwerk in kaart gebracht en een netwerktekenin
 * VLAN's en interfaces
 * IP ranges en adressen voor interfaces
 * Patchinformatie
+
+# Week 2
