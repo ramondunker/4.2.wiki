@@ -2901,3 +2901,9 @@ SpoolDir  %ROOT%\data
 
 ```
 ## Backup
+
+## Win10 Client
+
+## Domain Controller
+
+## File Server
