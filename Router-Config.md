@@ -1,0 +1,1 @@
+De instelling van de cisco devices fysieke hardware.
