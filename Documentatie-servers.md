@@ -2907,3 +2907,5 @@ SpoolDir  %ROOT%\data
 ## Domain Controller
 
 ## File Server
+
+## Squid Proxy
