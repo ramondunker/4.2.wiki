@@ -20,6 +20,7 @@ In de derde week hebben we de services opgezet. We hebben de volgende services o
 - File server (10.13.2.13)
 
 VLANS + DHCP Scopes:
+
 Harderwijk
 1311: 10.13.11.0/24 R: 10.13.11.1 Exclusion: 10.13.11.1 t/m .10
 1312: 10.13.12.0/22 R: 10.13.12.1 Exclusion: 10.13.12.1 t/m .10
