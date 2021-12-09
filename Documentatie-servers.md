@@ -2040,7 +2040,7 @@ Snort
 
 C:\Snort\etc\snort.conf
 
-'''
+```
 #--------------------------------------------------
 #   VRT Rule Packages Snort.conf
 #
