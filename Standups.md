@@ -10,14 +10,14 @@ In de tweede week hebben wij het fysieke netwerk aangelegd en ingesteld. Tegelij
 
 # Week 3
 In de derde week hebben we de services opgezet. We hebben de volgende services opgezet:
-- Syslog server (10.13.5.10)
-- Webserver met Moodle installatie (10.13.6.10)
-- Squid proxy server (10.13.3.10)
-- AD server (10.13.2.11)
-- DHCP server (10.13.2.10)
-- Backup server (10.13.4.10)
-- Exchange server (10.13.7.10)
-- File server (10.13.2.13)
+- Syslog server (10.13.5.10) | 3:00 Back-up
+- Webserver met Moodle installatie (10.13.6.10) | 2:00 Back-up
+- Squid proxy server (10.13.3.10) | 1:00 Back-up 
+- AD server (10.13.2.11) | 1:00 Back-up 
+- DHCP server (10.13.2.10) | 24:00 Back-up
+- Back-up server (10.13.4.10) | 24:00 Back-up
+- Exchange server (10.13.7.10) | 3:00 Back-up
+- File server (10.13.2.13) | 2:00 Back-up 
 -----------------------------------------------------------------
 VLANS + DHCP Scopes:
 
