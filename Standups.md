@@ -17,4 +17,4 @@ In de derde week hebben we de services opgezet. We hebben de volgende services o
 - DHCP server (10.13.2.10)
 - Backup server (10.13.4.10)
 - Exchange server (10.13.7.10)
-- File server (10.13.2.10)
+- File server (10.13.2.13)
