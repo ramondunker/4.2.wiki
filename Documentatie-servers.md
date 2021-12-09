@@ -2830,7 +2830,7 @@ Set-DhcpServerv4OptionValue -ComputerName "HW-DHCP.Harderwijk.uni" -Router "10.1
 ********************************************************************
 ```
 
-NXlog
+## NXlog
 
 ```
 
