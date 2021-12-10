@@ -27,7 +27,9 @@ Todo lijst voor elke fase.
 * Poorten shutten
 * 802.1x
 * Mac-address filtering
+* GPO's aanvullen
 * 
+
 ## Fase 3:
 * Redundancy netwerk niveau
 
