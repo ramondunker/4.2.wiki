@@ -9,12 +9,12 @@ Todo lijst voor elke fase.
 * Powershell automation scripts
 
 ## Fase 2:
-* Technisch-ontwerp met de volgende punten:
-** Top 5 bedreigingen in netwerk + oplossingen voor deze bedreigingen (met onderbouwing waarom deze top 5)
-** Geef impact aan van implementeren van top 5 (wat veranderd er voor beheerders en gebruikers)
-** korte uitleg over technieken:
-*** DHCP-Snooping
-*** ARP-protection
+## Technisch-ontwerp met de volgende punten:
+* Top 5 bedreigingen in netwerk + oplossingen voor deze bedreigingen (met onderbouwing waarom deze top 5)
+* Geef impact aan van implementeren van top 5 (wat veranderd er voor beheerders en gebruikers)
+* korte uitleg over technieken:
+## DHCP-Snooping
+## ARP-protection
 *** BPDU-Guard
 *** Gekozen siem oplossing
 ** Beschrijf opzet van SOC
