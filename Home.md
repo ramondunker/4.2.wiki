@@ -10,13 +10,13 @@ Todo lijst voor elke fase.
 
 ## Fase 2:
 ### Technisch-ontwerp met de volgende punten:
-1. Top 5 bedreigingen in netwerk + oplossingen voor deze bedreigingen (met onderbouwing waarom deze top 5)
-2. Geef impact aan van implementeren van top 5 (wat veranderd er voor beheerders en gebruikers)
-3. korte uitleg over technieken:
-4. DHCP-Snooping
-5. ARP-protection
-6. BPDU-Guard
-7. Gekozen siem oplossing
+* Top 5 bedreigingen in netwerk + oplossingen voor deze bedreigingen (met onderbouwing waarom deze top 5)
+* Geef impact aan van implementeren van top 5 (wat veranderd er voor beheerders en gebruikers)
+* korte uitleg over technieken:
+* DHCP-Snooping
+* ARP-protection
+* BPDU-Guard
+* Gekozen siem oplossing
 * Beschrijf opzet van SOC
 * Implementeer tooling om misbruik te voorkomen en te detecteren
 
