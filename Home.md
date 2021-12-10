@@ -20,6 +20,14 @@ Todo lijst voor elke fase.
 * Beschrijf opzet van SOC
 * Implementeer tooling om misbruik te voorkomen en te detecteren
 
+### Implementatie beveiliging
+* ACL's
+* RADIUS
+* BPDU-guard
+* Poorten shutten
+* 802.1x
+* Mac-address filtering
+* 
 ## Fase 3:
 * Redundancy netwerk niveau
 
