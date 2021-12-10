@@ -23,7 +23,7 @@ Todo lijst voor elke fase.
 ### Implementatie beveiliging
 * ACL's
 * RADIUS
-* BPDU-guard
+* Portfast, BPDU-guard
 * Poorten shutten
 * 802.1x
 * Mac-address filtering
