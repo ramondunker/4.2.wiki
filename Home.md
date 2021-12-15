@@ -29,6 +29,7 @@ Todo lijst voor elke fase.
 * Mac-address filtering
 * GPO's aanvullen
 * Firewall filtering
+* SIEM oplossing
 
 ## Fase 3:
 * Redundancy netwerk niveau
