@@ -22,9 +22,9 @@ Todo lijst voor elke fase.
 
 ### Implementatie beveiliging
 * ACL's
-* RADIUS
+* RADIUS - als niet lukt alleen 802.1x
 * Portfast, BPDU-guard
-* Poorten shutten
+* Poorten shutten - moet worden gedaan voor de oplevering, niet handig om te doen tijdens development fase
 * 802.1x
 * Mac-address filtering
 * GPO's aanvullen
