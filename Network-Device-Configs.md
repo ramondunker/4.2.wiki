@@ -1,7 +1,8 @@
 De instelling van de cisco devices fysieke hardware.
 
 ### HW-SW-1
-`Building configuration...
+`
+Building configuration...
 
 Current configuration : 9886 bytes
 !
@@ -518,4 +519,5 @@ line vty 5 15
  password 7 1211041916030D12232523
  transport input ssh
 !
-end`
+end
+`
