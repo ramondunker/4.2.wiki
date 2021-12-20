@@ -13,9 +13,6 @@ Todo lijst voor elke fase.
 * Top 5 bedreigingen in netwerk + oplossingen voor deze bedreigingen (met onderbouwing waarom deze top 5)
 * Geef impact aan van implementeren van top 5 (wat veranderd er voor beheerders en gebruikers)
 * korte uitleg over technieken:
-* DHCP-Snooping
-* ARP-protection
-* BPDU-Guard
 * Gekozen siem oplossing
 * Beschrijf opzet van SOC
 * Implementeer tooling om misbruik te voorkomen en te detecteren
