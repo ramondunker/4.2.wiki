@@ -18,10 +18,10 @@ Todo lijst voor elke fase.
 * Implementeer tooling om misbruik te voorkomen en te detecteren
 
 ### Implementatie beveiliging
-* ACL's
+* ACL's - na fusie?
 * RADIUS - in combinatie met 802.1x
 * Portfast, BPDU-guard
-* Poorten shutten - moet worden gedaan voor de oplevering, niet handig om te doen tijdens development fase
+* Poorten shutten - moet worden gedaan voor de assesment, niet handig om te doen tijdens development fase
 * 802.1x - in combinatie met Radius
 * Mac-address filtering
 * GPO's aanvullen
